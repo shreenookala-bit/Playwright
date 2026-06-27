@@ -1,0 +1,4 @@
+console.log("hello word");
+let a=10,b=20;
+console.log (a+b);
+
